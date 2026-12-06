@@ -20,6 +20,8 @@ nothing to install. Hosted on GitHub Pages: https://stevehines111.github.io/scra
 
 ## Stack
 - One file, `index.html`: HTML, CSS and JS inline. No build step, no framework.
+- `privacy.html`: the privacy page Google's sign-in screen links to. Nothing in the app links to it. Keep it true
+  when what the page loads or sends changes.
 - JSZip (cdnjs), heic2any (jsdelivr) and pdf-lib 1.17.1 (cdnjs), each loaded only when needed (a zip or scrapbook
   file, a HEIC photo, Save PDF), with SRI hashes.
 - DM Sans from Google Fonts, system font fallback.
@@ -33,7 +35,14 @@ nothing to install. Hosted on GitHub Pages: https://stevehines111.github.io/scra
   Google account as "Scrapbook relay"; its URL is `RELAY_URL` in `index.html`.
 
 ## Google Photos
-- Google Cloud project `scrapbook-510121`: Photos Picker API on, OAuth app in Testing mode with two approved test users.
+- Google Cloud project `scrapbook-510121`: Photos Picker API on, OAuth app In production, unverified (Steve published it
+  2026-12-06). Testing mode expired every approval after 7 days, and a Family Link supervised account (Makenna's) needs
+  a parent's approval each time, because the Photos scope is "sensitive" and Family Link only waives approval for
+  name/email sign-ins. Unverified means a "Google hasn't verified this app" screen on first approval and a lifetime cap
+  of 100 users; anyone with a Google account can now use the button for their own photos. Verification is not needed
+  for family use (the console's "requires verification" banner can sit); adding a logo would force it. `Back to
+  testing` on the Audience page undoes the publish.
+  Branding page: home page, `privacy.html` and authorized domain `stevehines111.github.io`.
   Web Client ID (public): `513388922895-t19kimvqn3g27m9he4lflflnn8ldbn1b.apps.googleusercontent.com`.
   Authorized origins: `https://stevehines111.github.io` and `http://localhost:8000` only. Scope: `photospicker.mediaitems.readonly`.
 - The button (tray empty state, and under Add photos) shows only on those two origins. `?gp=test` also shows it on
@@ -57,7 +66,7 @@ nothing to install. Hosted on GitHub Pages: https://stevehines111.github.io/scra
   2. Deploy → New deployment → type Web app. Execute as: Me. Who has access: Anyone. Deploy, authorize when asked.
   3. Copy the web app URL (ends in `/exec`) → set `RELAY_URL` in `index.html` → commit.
 - Checked with Google mocked (Playwright routes on port 8101) and with a real sign-in on localhost:8000. Not yet
-  established: Family Link on a supervised teen account, Safari on the MacBook.
+  established: that Makenna's approval now lasts past 7 days (published 2026-12-06), Safari on the MacBook.
 
 ## Auto organize
 Top-bar button that packs the current sheet's photos into the safe area (the 0.25 in inset). It guarantees:
