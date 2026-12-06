@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scrapbook privacy</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='6' width='19' height='22' rx='3' transform='rotate(-10 12 17)' fill='%23F2545B'/%3E%3Crect x='11' y='4' width='18' height='21' rx='3' transform='rotate(7 20 14)' fill='%23fff' stroke='%231E1B1A' stroke-width='2.4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap">
+<style>
+:root {
+  --accent-ink: #C8313A;
+  --ink: #1E1B1A;
+  --ink-2: #5F5955;
+  --desk: #ECE8E3;
+  --panel: #FFFFFF;
+  --line: #E9E4DF;
+  --font: "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; padding: 40px 20px 64px; font-family: var(--font); font-size: 16px; line-height: 1.55; color: var(--ink); background: var(--desk); -webkit-font-smoothing: antialiased; }
+main { max-width: 680px; margin: 0 auto; padding: 36px 40px 32px; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; }
+h1 { margin: 0 0 6px; font-size: 28px; letter-spacing: -0.02em; }
+h2 { margin: 30px 0 6px; font-size: 18px; letter-spacing: -0.01em; }
+p { margin: 0 0 10px; }
+ul { margin: 0 0 10px; padding-left: 22px; }
+li { margin-bottom: 6px; }
+a { color: var(--accent-ink); }
+.lead { color: var(--ink-2); margin-bottom: 4px; }
+.foot { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--ink-2); font-size: 14px; }
+@media (max-width: 560px) { main { padding: 26px 22px 24px; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Scrapbook privacy</h1>
+  <p class="lead">Scrapbook is a page for laying out your own photos on a sheet and printing them. Your photos stay on your computer.</p>
+
+  <h2>Your photos</h2>
+  <ul>
+    <li>Photos you add are opened by your browser on your own computer. They are not uploaded to us or to anyone else.</li>
+    <li>Scrapbook has no server of its own, no accounts, no analytics and no advertising.</li>
+    <li>Your work is saved in your browser's storage on the computer you are using, so a refresh loses nothing. Clearing your browser data removes it.</li>
+  </ul>
+
+  <h2>Google Photos</h2>
+  <p>The Google Photos button is optional. If you use it:</p>
+  <ul>
+    <li>You sign in with Google and choose photos in Google's own picker. Scrapbook can see only the photos you choose there, and nothing else in your Google Account.</li>
+    <li>The photos you choose are downloaded from Google to your browser and are used only to lay out and print your sheets.</li>
+    <li>Your sign-in is kept in the page's memory and is gone when you close or refresh the page.</li>
+    <li>If your browser blocks a download from Google, that photo is passed through a small relay run by the maker of Scrapbook on Google Apps Script. The relay fetches the photo with your own sign-in, hands it to your browser and stores nothing.</li>
+    <li>Scrapbook does not share, sell or keep your Google data, and does not use it for anything but showing you your own photos.</li>
+  </ul>
+  <p>You can remove Scrapbook's access at any time in your Google Account, under <a href="https://myaccount.google.com/connections">Third-party apps and services</a>.</p>
+
+  <h2>What the page loads from elsewhere</h2>
+  <ul>
+    <li>The page itself is served by GitHub Pages.</li>
+    <li>Its font comes from Google Fonts, and a few code libraries come from cdnjs and jsDelivr when they are needed.</li>
+    <li>As with any website, those services see the request from your browser. They do not receive your photos.</li>
+  </ul>
+
+  <h2>Questions</h2>
+  <p>Open an issue on the <a href="https://github.com/stevehines111/scrapbook">Scrapbook project page</a>.</p>
+
+  <p class="foot">Last updated December 6, 2026. <a href="./">Back to Scrapbook</a></p>
+</main>
+</body>
+</html>
